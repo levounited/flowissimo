@@ -1,0 +1,71 @@
+/* FLOWISSIMO.COM - MAIN STYLESHEET */
+
+:root {
+    --primary-dark: #0F172A;
+    --primary-blue: #3B82F6;
+    --accent-cyan: #06B6D4;
+    --white: #FFFFFF;
+    --off-white: #F8FAFC;
+    --light-grey: #E2E8F0;
+    --text-dark: #1E293B;
+    --text-grey: #64748B;
+    --success-green: #10B981;
+    --font-main: 'Inter', -apple-system, sans-serif;
+    --spacing-sm: 1rem;
+    --spacing-md: 2rem;
+    --spacing-lg: 4rem;
+    --spacing-xl: 6rem;
+    --radius-md: 8px;
+    --radius-lg: 12px;
+    --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.1);
+    --shadow-md: 0 4px 14px rgba(59, 130, 246, 0.15);
+    --shadow-lg: 0 10px 40px rgba(0, 0, 0, 0.1);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-main);
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--text-dark);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 var(--spacing-md);
+}
+
+h1 { font-size: 3.75rem; font-weight: 700; }
+h2 { font-size: 2.25rem; font-weight: 700; }
+
+.btn-primary {
+    background: var(--primary-blue);
+    color: var(--white);
+    padding: 14px 32px;
+    border-radius: var(--radius-md);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.nav {
+    background: var(--white);
+    border-bottom: 1px solid var(--light-grey);
+    padding: var(--spacing-sm) 0;
+}
+
+.hero {
+    padding: var(--spacing-xl) 0;
+    text-align: center;
+}
+
+.footer {
+    background: #0A0F1A;
+    color: var(--light-grey);
+    padding: var(--spacing-lg) 0;
+}
